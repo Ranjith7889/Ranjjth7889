@@ -1,103 +1,130 @@
-<!-- SECTION G: VISITOR COUNTER -->
+<!-- VISITOR COUNTER -->
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ranjith-kandhari&label=Profile%20Views&color=0e75b6&style=flat" alt="ranjith-kandhari" />
+  <img src="https://komarev.com/ghpvc/?username=ranjith-kandhari&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 <!-- OPEN TO WORK BANNER -->
 <div align="center">
-  <img src="https://img.shields.io/badge/🟢%20OPEN%20TO%20WORK-Available%20Immediately-2ea44f?style=for-the-badge" alt="Open to Work"/>
-  <img src="https://img.shields.io/badge/Role-ML%20%7C%20Data%20Science%20%7C%20Cloud%20%7C%20SDE-0A66C2?style=for-the-badge" alt="Roles"/>
+  <img src="https://img.shields.io/badge/🟢%20OPEN%20TO%20WORK-Available%20Immediately-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Roles-ML%20%7C%20Data%20Science%20%7C%20Cloud%20%7C%20SDE-0A66C2?style=for-the-badge" />
 </div>
-<!-- SECTION A: ANIMATED HEADER -->
+<br/>
+<!-- HEADER -->
 <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" alt="wave"/>
-  <h1>Hi there, I'm Ranjith Parameshwar Kandhari!</h1>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Fresh+Graduate+%7C+Open+to+Work+%F0%9F%9F%A2;AI+%26+ML+Engineer+%F0%9F%A4%96;AWS+Cloud+Computing+Intern+%E2%98%81%EF%B8%8F;Actively+Seeking+Full-Time+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+  <h1>Hi, I'm Ranjith Parameshwar Kandhari!</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Fresh+Graduate+%7C+Open+to+Work+%F0%9F%9F%A2;AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;AWS+Cloud+Computing+Intern+%E2%98%81%EF%B8%8F;Data+Science+%7C+Python+%7C+Scikit-learn;Actively+Seeking+Full-Time+Opportunities+%F0%9F%9A%80" />
 </div>
+<br/>
 
 🙋‍♂️ About Me
-I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute of Engineering and Technology (CGPA: 8.1), passionate about Machine Learning, Data Analysis, and Cloud Computing. I'm actively looking for full-time opportunities where I can contribute, grow, and build impactful solutions.
-
-
-🌾 Built an Agriculture Crop Prediction ML model with 90%+ accuracy using Random Forest & Decision Trees
-📊 Love working with data — from cleaning and visualization to building predictive models
-🎯 Focused on Machine Learning, Data Science, and AI applications
-🌱 Currently sharpening skills in Deep Learning and advanced Data Visualization
-☁️ Interned at AWS — hands-on with Cloud Computing services
-🎓 Fresh Graduate (June 2026) — CGPA: 8.1 — ready to join immediately
-💼 Actively seeking full-time roles in ML, Data Science, Cloud, or Software Development
-
-
+I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute of Engineering and Technology (CGPA: 8.1), passionate about Machine Learning, Data Analysis, and Cloud Computing. I love turning raw data into powerful insights and building AI-driven solutions.
+🎓Fresh Graduate — June 2026 — Ready to Join Immediately🌾Built Agriculture Crop Prediction ML model — 90%+ accuracy☁️AWS Cloud Computing Intern — EC2, S3, Lambda, IAM📊Passionate about Data Science, Visualization & AI💼Actively seeking Full-Time roles in ML / Data Science / Cloud / SDE
+<br/>
 
 💼 Internship Experience
-☁️ AWS Cloud Computing Intern
-Amazon Web Services (AWS)
+<table>
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="80px"/></td>
+    <td>
+      <strong>☁️ AWS Cloud Computing Intern</strong><br/>
+      <em>Amazon Web Services (AWS)</em><br/><br/>
+      🖥️ Hands-on with <strong>EC2, S3, Lambda, IAM</strong><br/>
+      🚀 Deployed & managed apps on AWS infrastructure<br/>
+      🔐 Implemented IAM roles & policies for access control<br/>
+      📦 Used Amazon S3 for scalable storage & retrieval<br/>
+      ⚡ Explored serverless computing with AWS Lambda<br/>
+      🌐 Practiced cloud architecture & cost optimization
+    </td>
+  </tr>
+</table>
+<br/>
 
-🖥️ Worked with core AWS services including EC2, S3, Lambda, and IAM
-🚀 Deployed and managed cloud-based applications on AWS infrastructure
-🔐 Implemented IAM roles & policies for secure access control
-📦 Used Amazon S3 for scalable data storage and retrieval
-⚡ Explored serverless computing with AWS Lambda for event-driven workflows
-🌐 Gained experience with cloud architecture, cost optimization, and best practices
-
+🚀 Projects
+<table>
+  <tr>
+    <td width="60px" align="center">🌾</td>
+    <td>
+      <strong>Agriculture Crop Prediction in India using ML</strong> — Mar 2025 – Apr 2025<br/>
+      Developed an ML model recommending optimal crops based on soil, region & weather data.<br/>
+      Used <strong>Random Forest & Decision Trees</strong> — achieved <strong>90%+ accuracy</strong>.<br/>
+      Processed multi-state datasets with <strong>Pandas & Matplotlib</strong>.
+    </td>
+  </tr>
+</table>
+<br/>
 
 🛠️ Tech Stack
 💻 Programming Languages
-Show Image
-Show Image
-Show Image
-Show Image
-🤖 Data Science & ML
-Show Image
-Show Image
-Show Image
-Show Image
-Show Image
-Show Image
-Show Image
-☁️ Cloud (AWS)
-Show Image
-Show Image
-Show Image
-Show Image
-Show Image
-🛠️ Tools
-Show Image
-Show Image
-Show Image
-Show Image
-
-🌐 Connect With Me
 <p align="left">
-  <a href="https://www.linkedin.com/in/ranjith-kandhari-8679bb389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:kandhariranjith0@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-kandhariranjith0-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
 </p>
+🤖 Data Science & Machine Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white&labelColor=150458" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white&labelColor=013243" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/MS%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="48"/>
+</p>
+☁️ Cloud — AWS
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" height="48"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white" height="48"/>
+</p>
+🛠️ Tools & Technologies
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,jupyter&theme=dark" />
+</p>
+<br/>
 
 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ranjith-kandhari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ranjith-kandhari&theme=tokyonight&hide_border=true" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ranjith-kandhari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=10" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ranjith-kandhari&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjith-kandhari&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjith-kandhari&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="42%" />
 </p>
+<br/>
 
 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ranjith-kandhari&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=ranjith-kandhari&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </p>
+<br/>
 
-🤝 Let's Connect!
-🟢 I am actively looking for full-time opportunities in Machine Learning, Data Science, Cloud Computing, or Software Development. If you have a role that fits, I would love to connect!
+🌐 Connect With Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/ranjith-kandhari-8679bb389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:kandhariranjith0@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/ranjith-kandhari-8679bb389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:kandhariranjith0@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-kandhariranjith0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
-<p align="center">
+<br/>
+
+<div align="center">
+  <h3>🟢 Actively Looking for Full-Time Opportunities!</h3>
+  <p>If you have a role in <strong>ML / Data Science / Cloud / Software Development</strong> — let's talk!</p>
+  <br/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <br/><br/>
   <i>"Turning data into decisions, one model at a time." 🤖📊</i>
-</p>
+</div>
