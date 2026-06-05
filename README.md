@@ -12,8 +12,8 @@
 <div align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
   <h1>Hi, I'm Ranjith Parameshwar Kandhari!</h1>
-  <!-- AI WORKING GIF -->
-  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="480px" alt="AI Developer at Work"/>
+  <!-- PROFESSIONAL BANNER -->
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500px" alt="Coding Banner"/>
   <br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Fresh+Graduate+%7C+Open+to+Work+%F0%9F%9F%A2;AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;AWS+Cloud+Computing+Intern+%E2%98%81%EF%B8%8F;Data+Science+%7C+Python+%7C+Scikit-learn;Actively+Seeking+Full-Time+Opportunities+%F0%9F%9A%80" />
 </div>
@@ -29,18 +29,17 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
   <tr>
     <td align="center" width="120px">
       <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="90px"/><br/>
-      <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="90px"/>
-    </td>
-    <td>
-      <strong>☁️ AWS Cloud Computing Intern</strong><br/>
-      <em>Amazon Web Services (AWS)</em><br/><br/>
-      🖥️ Hands-on with <strong>EC2, S3, Lambda, IAM</strong><br/>
-      🚀 Deployed & managed cloud-based applications on AWS infrastructure<br/>
-      🔐 Implemented IAM roles & policies for secure access control<br/>
-      📦 Used Amazon S3 for scalable data storage and retrieval<br/>
-      ⚡ Explored serverless computing with AWS Lambda for event-driven workflows<br/>
-      🌐 Practiced cloud architecture, cost optimization & best practices
-    </td>
+</td>
+<td>
+  <strong>☁️ AWS Cloud Computing Intern</strong><br/>
+  <em>Amazon Web Services (AWS)</em><br/><br/>
+  🖥️ Hands-on with <strong>EC2, S3, Lambda, IAM</strong><br/>
+  🚀 Deployed & managed cloud-based applications on AWS infrastructure<br/>
+  🔐 Implemented IAM roles & policies for secure access control<br/>
+  📦 Used Amazon S3 for scalable data storage and retrieval<br/>
+  ⚡ Explored serverless computing with AWS Lambda for event-driven workflows<br/>
+  🌐 Practiced cloud architecture, cost optimization & best practices
+</td>
   </tr>
 </table>
 <br/>
@@ -49,7 +48,7 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 <table>
   <tr>
     <td align="center" width="120px">
-      <img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" width="90px" alt="ML Project"/>
+      <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" width="75px" alt="ML Project"/>
     </td>
     <td>
       <strong>🌾 Agriculture Crop Prediction in India using ML</strong> &nbsp;&nbsp; <em>Mar 2025 – Apr 2025</em><br/><br/>
@@ -156,7 +155,7 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 <br/>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60px"/>
+  <img src="https://cdn-icons-png.flaticon.com/512/1077/1077012.png" width="55px"/>
   <h3>🟢 Actively Looking for Full-Time Opportunities!</h3>
   <p>If you have a role in <strong>ML / Data Science / Cloud / Software Development</strong> — I'd love to connect and contribute!</p>
   <br/>
