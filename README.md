@@ -1,6 +1,6 @@
 <!-- VISITOR COUNTER -->
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ranjith-kandhari&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Ranjith7889&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 <!-- OPEN TO WORK BANNER -->
 <div align="center">
@@ -12,6 +12,7 @@
 <div align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
   <h1>Hi, I'm Ranjith Parameshwar Kandhari!</h1>
+  <img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="480px" alt="AI ML Banner"/><br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Fresh+Graduate+%7C+Open+to+Work+%F0%9F%9F%A2;AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;AWS+Cloud+Computing+Intern+%E2%98%81%EF%B8%8F;Data+Science+%7C+Python+%7C+Scikit-learn;Actively+Seeking+Full-Time+Opportunities+%F0%9F%9A%80" />
 </div>
 <br/>
@@ -58,6 +59,7 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
 </p>
+
 🤖 Data Science & Machine Learning
 <p align="left">
   <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
@@ -74,6 +76,7 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
   &nbsp;
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="48"/>
 </p>
+
 ☁️ Cloud — AWS
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws&theme=dark" />
@@ -86,6 +89,7 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
   &nbsp;
   <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white" height="48"/>
 </p>
+
 🛠️ Tools & Technologies
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,jupyter&theme=dark" />
@@ -94,17 +98,17 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 
 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ranjith-kandhari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=10" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ranjith-kandhari&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ranjith7889&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=10" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ranjith7889&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjith-kandhari&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="42%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ranjith7889&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="42%" />
 </p>
 <br/>
 
 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ranjith-kandhari&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Ranjith7889&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </p>
 <br/>
 
