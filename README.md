@@ -19,6 +19,7 @@
 🙋‍♂️ About Me
 I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute of Engineering and Technology (CGPA: 8.1), passionate about Machine Learning, Data Analysis, and Cloud Computing. I'm actively looking for full-time opportunities where I can contribute, grow, and build impactful solutions.
 
+
 🌾 Built an Agriculture Crop Prediction ML model with 90%+ accuracy using Random Forest & Decision Trees
 📊 Love working with data — from cleaning and visualization to building predictive models
 🎯 Focused on Machine Learning, Data Science, and AI applications
@@ -26,6 +27,7 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 ☁️ Interned at AWS — hands-on with Cloud Computing services
 🎓 Fresh Graduate (June 2026) — CGPA: 8.1 — ready to join immediately
 💼 Actively seeking full-time roles in ML, Data Science, Cloud, or Software Development
+
 
 
 💼 Internship Experience
@@ -68,7 +70,7 @@ Show Image
 
 🌐 Connect With Me
 <p align="left">
-  <a href="https://www.linkedin.com/in/ranjith-kandhari" target="_blank">
+  <a href="https://www.linkedin.com/in/ranjith-kandhari-8679bb389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:kandhariranjith0@gmail.com">
