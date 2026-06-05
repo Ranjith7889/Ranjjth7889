@@ -12,7 +12,9 @@
 <div align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
   <h1>Hi, I'm Ranjith Parameshwar Kandhari!</h1>
-  <img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="480px" alt="AI ML Banner"/><br/><br/>
+  <!-- AI WORKING GIF -->
+  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="480px" alt="AI Developer at Work"/>
+  <br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Fresh+Graduate+%7C+Open+to+Work+%F0%9F%9F%A2;AI+%26+Machine+Learning+Engineer+%F0%9F%A4%96;AWS+Cloud+Computing+Intern+%E2%98%81%EF%B8%8F;Data+Science+%7C+Python+%7C+Scikit-learn;Actively+Seeking+Full-Time+Opportunities+%F0%9F%9A%80" />
 </div>
 <br/>
@@ -25,16 +27,19 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 💼 Internship Experience
 <table>
   <tr>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="80px"/></td>
+    <td align="center" width="120px">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="90px"/><br/>
+      <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="90px"/>
+    </td>
     <td>
       <strong>☁️ AWS Cloud Computing Intern</strong><br/>
       <em>Amazon Web Services (AWS)</em><br/><br/>
       🖥️ Hands-on with <strong>EC2, S3, Lambda, IAM</strong><br/>
-      🚀 Deployed & managed apps on AWS infrastructure<br/>
-      🔐 Implemented IAM roles & policies for access control<br/>
-      📦 Used Amazon S3 for scalable storage & retrieval<br/>
-      ⚡ Explored serverless computing with AWS Lambda<br/>
-      🌐 Practiced cloud architecture & cost optimization
+      🚀 Deployed & managed cloud-based applications on AWS infrastructure<br/>
+      🔐 Implemented IAM roles & policies for secure access control<br/>
+      📦 Used Amazon S3 for scalable data storage and retrieval<br/>
+      ⚡ Explored serverless computing with AWS Lambda for event-driven workflows<br/>
+      🌐 Practiced cloud architecture, cost optimization & best practices
     </td>
   </tr>
 </table>
@@ -43,12 +48,37 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 🚀 Projects
 <table>
   <tr>
-    <td width="60px" align="center">🌾</td>
+    <td align="center" width="120px">
+      <img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" width="90px" alt="ML Project"/>
+    </td>
     <td>
-      <strong>Agriculture Crop Prediction in India using ML</strong> — Mar 2025 – Apr 2025<br/>
-      Developed an ML model recommending optimal crops based on soil, region & weather data.<br/>
-      Used <strong>Random Forest & Decision Trees</strong> — achieved <strong>90%+ accuracy</strong>.<br/>
-      Processed multi-state datasets with <strong>Pandas & Matplotlib</strong>.
+      <strong>🌾 Agriculture Crop Prediction in India using ML</strong> &nbsp;&nbsp; <em>Mar 2025 – Apr 2025</em><br/><br/>
+      📌 Developed an ML model recommending optimal crops based on soil, region & weather data<br/>
+      🌲 Applied <strong>Random Forest & Decision Trees</strong> — achieved <strong>90%+ accuracy</strong><br/>
+      📊 Processed & visualized multi-state datasets using <strong>Pandas & Matplotlib</strong><br/>
+      🤖 Delivered an AI-driven tool supporting efficient agricultural planning
+    </td>
+  </tr>
+</table>
+<br/>
+
+🎓 Education & Certifications
+<table>
+  <tr>
+    <td align="center" width="80px">🏛️</td>
+    <td>
+      <strong>B.Tech — Computer Science & Engineering (AIML)</strong><br/>
+      Brilliant Institute of Engineering and Technology, Abdullapurmet<br/>
+      <em>Graduated: June 2026 &nbsp;|&nbsp; CGPA: 8.1</em><br/>
+      📚 Relevant: DSA, DBMS, Machine Learning, AI, Software Engineering, OS
+    </td>
+  </tr>
+  <tr><td colspan="2"><br/></td></tr>
+  <tr>
+    <td align="center" width="80px">📜</td>
+    <td>
+      <strong>Basics of MS Power BI</strong> — UniAthena<br/>
+      <em>Certified in Business Intelligence & Data Visualization</em>
     </td>
   </tr>
 </table>
@@ -59,14 +89,13 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
 </p>
-
 🤖 Data Science & Machine Learning
 <p align="left">
   <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white&labelColor=150458" height="48"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="48"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white&labelColor=013243" height="48"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="48"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" height="48"/>
   &nbsp;
@@ -76,7 +105,6 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
   &nbsp;
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="48"/>
 </p>
-
 ☁️ Cloud — AWS
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws&theme=dark" />
@@ -89,21 +117,24 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
   &nbsp;
   <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white" height="48"/>
 </p>
-
 🛠️ Tools & Technologies
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,jupyter&theme=dark" />
 </p>
 <br/>
 
-📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ranjith7889&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=10" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ranjith7889&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ranjith7889&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="42%" />
-</p>
+💡 What I Bring to the Table
+<div align="center">
+🧠 Strong ML Foundation☁️ Cloud Experience📊 Data StorytellingRegression, Classification, ClusteringAWS EC2, S3, Lambda, IAMTableau, Power BI, MatplotlibRandom Forest, Decision TreesServerless ArchitecturePandas, NumPy, Excel90%+ accuracy on real datasetsCloud deployment & cost optimizationSQL & data wrangling
+</div>
+<br/>
+
+📈 Soft Skills & Work Style
+✅  Fast Learner        —  Adapted quickly to AWS cloud environment during internship
+✅  Problem Solver      —  Built end-to-end ML pipeline from raw data to 90%+ accuracy
+✅  Detail Oriented     —  Clean, well-documented code and structured analysis
+✅  Team Player         —  Collaborative and communication-focused approach
+✅  Growth Mindset      —  Continuously upskilling in Deep Learning & Cloud
 <br/>
 
 🏆 GitHub Trophies
@@ -125,8 +156,9 @@ I'm a fresh B.Tech graduate in Computer Science (AIML) from Brilliant Institute 
 <br/>
 
 <div align="center">
+  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60px"/>
   <h3>🟢 Actively Looking for Full-Time Opportunities!</h3>
-  <p>If you have a role in <strong>ML / Data Science / Cloud / Software Development</strong> — let's talk!</p>
+  <p>If you have a role in <strong>ML / Data Science / Cloud / Software Development</strong> — I'd love to connect and contribute!</p>
   <br/>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
   <br/><br/>
